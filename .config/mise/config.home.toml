@@ -32,6 +32,7 @@ yt-dlp = { version = "latest", rename_exe = "yt-dlp" }
 "mas:1491071483" = "latest" # Tot
 
 [dotfiles]
+"~/.claude/settings.json" = "~/.dotfiles/.claude/settings.json"
 "~/.config/fish/conf.d/abbrs-home.fish" = "~/.dotfiles/.config/fish/home/abbrs.fish"
 "~/.config/git/identity" = "~/.dotfiles/.config/git/identity.home"
 "~/.config/yt-dlp/config" = "~/.dotfiles/.config/yt-dlp/config"
