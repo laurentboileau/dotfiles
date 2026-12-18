@@ -9,6 +9,7 @@ yt-dlp = { version = "latest", rename_exe = "yt-dlp" }
 "brew:gnupg" = "latest"
 "brew:irssi" = "latest"
 "brew:pinentry-mac" = "latest"
+"brew:pointfreeco/tap/pfw" = "latest"
 "brew:tree" = "latest"
 "brew:wget" = "latest"
 "brew-cask:ghostty" = "latest"
