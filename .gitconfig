@@ -13,10 +13,6 @@
 	# Include summaries of merged commits in newly created merge commit messages
 	log = true
 
-[user]
-
-	name = Laurent Boileau
-
 [init]
 
 	defaultBranch = main

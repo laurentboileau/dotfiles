@@ -1,12 +1,21 @@
 [user]
 
+	name = Laurent Boileau
 	email = developer@laurentboileau.com
 	signingkey = ~/.ssh/id_git_signing
+
+[gpg]
+
+	format = ssh
+
+[gpg "ssh"]
+
+	allowedSignersFile = ~/.ssh/allowed_signers
 
 [commit]
 
 	gpgsign = true
 
-[gpg]
+[tag]
 
-	format = ssh
+	gpgsign = true
