@@ -3,6 +3,10 @@
     "defaultMode": "auto"
   },
   "model": "sonnet",
+  "enabledPlugins": {
+    "mattpocock-skills@claude-plugins-official": true,
+    "swift-lsp@claude-plugins-official": true
+  },
   "modelSettings": {
     "claude-sonnet-5-5": {
       "effortLevel": "medium"
@@ -17,8 +21,5 @@
     }
   },
   "autoMemoryEnabled": false,
-  "theme": "auto",
-  "enabledPlugins": {
-    "mattpocock-skills@claude-plugins-official": true
-  }
+  "theme": "auto"
 }
