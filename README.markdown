@@ -71,31 +71,3 @@ Follow the [Autocompletion][autocompletion] steps for fish shell.
 [autocompletion]: https://mise.jdx.dev/installing-mise.html#autocompletion
 
 Start a new shell to apply changes.
-
-## Verified Commits
-
-`gnupg` and `pinentry-mac` are installed by bootstrap.
-
-Import private key.
-
-```
-gpg --import private.pgp
-```
-
-Trust private key.
-
-```
-gpg --edit-key user@email.com
-gpg> trust
-gpg> save
-```
-
-#### See also
-
-- [Restart gpg-agent][restart-gpg-agent]
-- [Configure GPG for Tower][tower-gpg-key]
-- [gpg: Sorry, no terminal at all requested - can't get input][gpg-conf]
-
-[restart-gpg-agent]: https://superuser.com/a/1150399
-[tower-gpg-key]: https://www.git-tower.com/help/guides/integration/gpg/mac
-[gpg-conf]: https://stackoverflow.com/a/51174117

@@ -6,9 +6,7 @@ yt-dlp = { version = "latest", rename_exe = "yt-dlp" }
 
 [bootstrap.packages]
 "brew:gh" = "latest"
-"brew:gnupg" = "latest"
 "brew:irssi" = "latest"
-"brew:pinentry-mac" = "latest"
 "brew:pointfreeco/tap/pfw" = "latest"
 "brew:tree" = "latest"
 "brew:wget" = "latest"
@@ -39,5 +37,3 @@ yt-dlp = { version = "latest", rename_exe = "yt-dlp" }
 "~/.config/fish/conf.d/abbrs-home.fish" = "~/.dotfiles/.config/fish/home/abbrs.fish"
 "~/.config/git/identity" = "~/.dotfiles/.config/git/identity.home"
 "~/.config/yt-dlp/config" = "~/.dotfiles/.config/yt-dlp/config"
-"~/.gnupg/gpg-agent.conf" = "~/.dotfiles/.gnupg/gpg-agent.conf"
-"~/.gnupg/gpg.conf" = "~/.dotfiles/.gnupg/gpg.conf"
